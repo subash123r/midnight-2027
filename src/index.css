@@ -1,0 +1,16 @@
+@import "tailwindcss";
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:radial-gradient(ellipse at top,#1b2150,#05060f 60%) fixed #05060f;color:#f6ecd2;font-family:Jost,system-ui,sans-serif}
+h1,h2,h3,.disp{font-family:Cinzel,serif}
+.gold{background:linear-gradient(90deg,#b8862b,#ffe9a8,#d4a63f,#ffe9a8);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px #d4a63f66);animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:200%}}
+.glass{background:#ffffff0d;border:1px solid #d4a63f44;backdrop-filter:blur(12px);border-radius:1.25rem}
+.btn{display:inline-flex;gap:.5rem;align-items:center;justify-content:center;min-height:44px;padding:.6rem 1.25rem;border-radius:99px;background:linear-gradient(120deg,#ffe9a8,#c9962f);color:#14100a;font-weight:500;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 24px #d4a63f88}
+.inp{width:100%;min-height:44px;padding:.6rem 1rem;border-radius:.75rem;background:#05060fcc;border:1px solid #d4a63f66;outline:none}
+.inp:focus{border-color:#ffe9a8}
+section{min-height:60vh;max-width:64rem;margin:auto;padding:6rem 1.25rem 2rem;text-align:center;scroll-margin-top:0}
+h2{font-size:clamp(1.7rem,5vw,2.8rem);margin-bottom:2rem}
+.stars{position:fixed;inset:0;z-index:-1;background-image:radial-gradient(1px 1px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 130px 90px,#ffe9a8,transparent),radial-gradient(1px 1px at 80px 160px,#fff,transparent);background-size:200px 200px;animation:tw 4s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.25}to{opacity:.8}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
